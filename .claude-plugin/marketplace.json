@@ -28,6 +28,7 @@
     },
     {
       "name": "quickbooks",
+      "displayName": "Intuit QuickBooks",
       "source": "./plugins/quickbooks-labs",
       "description": "QuickBooks bookkeeping for small businesses: bank feeds, receipts, and reports.",
       "homepage": "https://free.app.intuit.com/quickbooks-labs",

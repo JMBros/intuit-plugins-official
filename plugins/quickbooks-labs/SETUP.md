@@ -10,18 +10,16 @@ a separate plugin: it does not replace ClaudeBooks, and with both enabled Claude
 of every skill and tool. Before you install, open **Cowork → Customize → Plugins** and remove
 **ClaudeBooks**.
 
-1. Download the latest release,
-   [`quickbooks-labs.plugin`](https://static.boon.intuit.com/quickbooks-labs/quickbooks-labs.plugin), or
-   build it (`pnpm build:mcp-plugin` writes `claudebooks/dist/quickbooks-labs-<version>.plugin`).
-2. In Claude Desktop, open **Cowork → Customize → Plugins**, upload the file, and enable
-   **Intuit QuickBooks**.
-3. Start a **new** chat or Cowork task. The skills load in a normal chat as well as in Cowork. A
+1. Install the latest release. In Claude Desktop, open **Cowork → Customize → Plugins**, search for
+   **Intuit QuickBooks** and click Connect.
+2. Start a **new** chat or Cowork task. The skills load in a normal chat as well as in Cowork. A
    conversation that is already open keeps the skill list it started with. If a new chat still
    does not list the skills or the Intuit QuickBooks connector, quit Claude Desktop completely and
    open it again.
+
 **For a business owner**
 
-4. Type `/` and confirm these commands are listed:
+3. Type `/` and confirm these commands are listed:
 
    - `/intuit-quickbooks:onboard`
    - `/intuit-quickbooks:configure`
