@@ -39,8 +39,20 @@
         "quickbooks",
         "accounting",
         "quickbooks-labs",
-        "mcp"
+        "mcp",
+        "business",
+        "finance",
+        "reports",
+        "payroll",
+        "invoicing",
+        "lending",
+        "profit and loss",
+        "balance sheet",
+        "cash flow"
       ]
     }
-  ]
+  ],
+  "renames": {
+    "quickbooks-labs": "quickbooks"
+  }
 }
